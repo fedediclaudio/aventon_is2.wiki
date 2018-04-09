@@ -1,3 +1,8 @@
 # Entrega 1
 
 [SRS](https://github.com/fedediclaudio/aventon_is2/blob/master/SRS%201.0.docx?raw=true)
+
+[Entrevista 1](https://github.com/fedediclaudio/aventon_is2/blob/master/Entrevista%201.doc?raw=true)
+
+[Entrevista 2](https://github.com/fedediclaudio/aventon_is2/blob/master/Entrevista%202.doc?raw=true)
+
