@@ -6,3 +6,7 @@
 
 [Entrevista 2](https://github.com/fedediclaudio/aventon_is2/blob/master/Entrevista%202.doc?raw=true)
 
+# Entrega 2
+
+[Diseño de datos]
+
