@@ -8,5 +8,5 @@
 
 # Entrega 2
 
-[Diseño de datos](
+[Diseño de datos](https://github.com/fedediclaudio/aventon_is2/blob/master/DER.pdf)
 
