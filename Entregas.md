@@ -10,3 +10,8 @@
 
 [Diseño de datos](https://github.com/fedediclaudio/aventon_is2/blob/master/DER.pdf)
 
+# Entrega 3
+
+[PGP](https://github.com/fedediclaudio/aventon_is2/blob/master/IS2_PGP.doc)
+[Riesgos](https://github.com/fedediclaudio/aventon_is2/blob/master/IS2_Riesgos.doc)
+
